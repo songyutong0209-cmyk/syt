@@ -1,8 +1,19 @@
 # Personal Portfolio V1.0 当前执行状态
 
-更新日期：2026-12-12。阶段：Phase 01 修复 + Phase 02 素材准备 + **Phase 03 首页视觉设计与交互（已完成）**。
+更新日期：2026-12-12。阶段：Phase 01 修复 + Phase 02 素材准备 + **Phase 03 首页视觉设计与交互（已完成）** + **Phase 04 GitHub Pages 部署（本地部分已完成，推送待负责人确认公开范围）**。
 
 此文件供设计决策中心查看；每条执行任务完成后更新。设计判断与新命令由设计决策中心负责，当前工作区负责开发执行、素材处理与验证。
+
+## Phase 04 — GitHub Pages 部署（2026-12-12 进行中）
+
+目标地址 `https://songyutong0209-cmyk.github.io/syt/`，远程仓库 `https://github.com/songyutong0209-cmyk/syt.git`（公开、初始为空）。**视觉设计、动态效果与信息架构均未改动。**
+
+- **个人信息补齐**：`profile.js` 填入负责人提供的联系方式（微信 `Syt58741`、邮箱 `songyutong82@outlook.com`）；首页信息区以纯文本展示 `WeChat · Syt58741`，Contact 段落同时列出邮箱与微信，不做成胶囊按钮或链接。About 正文仍未提供，保留待补充文案。
+- **照片**：`homepage-assets/self photo.jpg` → `public/images/self-photo.jpg`；按负责人要求尺寸相对首版减半（`clamp(3rem, 6vw, 5rem)`，移动端 3.5rem）并设 `opacity: 0.7`；`object-position: center 32%` 避免裁到面部。
+- **base 与工作流**：`vite.config.js` 的 `base` 由 `'./'` 改为 `'/syt/'`；新增 `.github/workflows/deploy.yml`（push 到 main 或手动触发，npm ci → build → configure-pages → upload-pages-artifact → deploy-pages），新增 `public/.nojekyll` 避免 Jekyll 处理。`assetUrl` 仍统一拼 `import.meta.env.BASE_URL`，无需改动数据层。
+- **生产验证**：`npm run build` 通过，`dist/index.html` 资源路径为 `/syt/assets/...`；在 `http://127.0.0.1:4173/syt/` 用真实 Chrome 跑全量验收，11 页、导航/刷新/前后退/项目切换/分区聚焦/404/移动端无溢出/图片全部通过，控制台零错误；hover 实测 `blur(12px)`→`blur(0)`、`scale 1`→`1.05`，照片 `opacity 0.7` / 宽 80px。
+- **排障记录**：Vite dev server 可能把 CSS 转换结果缓存为空字符串，导致样式整体失效；`touch` 对应 CSS 文件即可触发重新转换，无需重启服务。`verify-browser.mjs` 的 sectionFocus 断言存在偶发竞态，单独复现与重跑均通过。
+- **Git**：首次本地提交 `3e8b575`（134 文件，76.8 MB）；`.gitignore` 追加 `.workbuddy/`，与原有 `node_modules/`、`dist/`、`work/`、`*.pdf`、`.env*` 一起排除非公开内容。当前分支待改为 `main`，`origin` 待配置，**push 须待负责人确认公开范围后执行**。
 
 ## Phase 03 — 首页 V1.0（2026-12-12 完成）
 

@@ -3,8 +3,8 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  // Relative asset URLs support future static hosting under a subdirectory.
-  base: './',
+  // GitHub Pages project site: https://songyutong0209-cmyk.github.io/syt/
+  base: '/syt/',
   server: {
     fs: {
       deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/work/**',

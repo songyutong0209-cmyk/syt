@@ -1,0 +1,165 @@
+{
+  "cover": {
+    "src": "projects/moonlit-mall/cover.webp",
+    "width": 1920,
+    "height": 1080,
+    "source": "ual",
+    "sourcePage": 1,
+    "crop": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "alt": "Moonlit Mall 原项目封面"
+  },
+  "outcomes": [
+    {
+      "src": "projects/moonlit-mall/outcome-01.webp",
+      "width": 2560,
+      "height": 1440,
+      "source": "ual",
+      "sourcePage": 8,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alt": "商城页面与睡眠币兑换流程"
+    },
+    {
+      "src": "projects/moonlit-mall/outcome-02.webp",
+      "width": 2560,
+      "height": 1440,
+      "source": "ual",
+      "sourcePage": 9,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alt": "消费小票与海报"
+    },
+    {
+      "src": "projects/moonlit-mall/outcome-03.webp",
+      "width": 2560,
+      "height": 1440,
+      "source": "ual",
+      "sourcePage": 10,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alt": "虚构商品渲染成果"
+    }
+  ],
+  "motif": {
+    "status": "reference-only",
+    "finalAsset": null,
+    "reference": {
+      "src": "projects/moonlit-mall/motif-reference.webp",
+      "width": 338,
+      "height": 370,
+      "source": "ual",
+      "sourcePage": 5,
+      "crop": [
+        0.852,
+        0.684,
+        0.94,
+        0.855
+      ],
+      "alt": "睡眠币原版画面裁切，保留背景"
+    }
+  },
+  "pages": [
+    {
+      "src": "projects/moonlit-mall/pages/01-ual-p01.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 1,
+      "supplemental": false
+    },
+    {
+      "src": "projects/moonlit-mall/pages/02-ual-p02.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 2,
+      "supplemental": false
+    },
+    {
+      "src": "projects/moonlit-mall/pages/03-ual-p03.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 3,
+      "supplemental": false
+    },
+    {
+      "src": "projects/moonlit-mall/pages/04-ual-p04.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 4,
+      "supplemental": false
+    },
+    {
+      "src": "projects/moonlit-mall/pages/05-ual-p05.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 5,
+      "supplemental": false
+    },
+    {
+      "src": "projects/moonlit-mall/pages/06-ual-p06.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 6,
+      "supplemental": false
+    },
+    {
+      "src": "projects/moonlit-mall/pages/07-ual-p07.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 7,
+      "supplemental": false
+    },
+    {
+      "src": "projects/moonlit-mall/pages/08-ual-p08.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 8,
+      "supplemental": false
+    },
+    {
+      "src": "projects/moonlit-mall/pages/09-ual-p09.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 9,
+      "supplemental": false
+    },
+    {
+      "src": "projects/moonlit-mall/pages/10-ual-p10.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 10,
+      "supplemental": false
+    }
+  ],
+  "pdf": {
+    "src": "projects/moonlit-mall/moonlit-mall.pdf",
+    "pageCount": 10,
+    "type": "rasterized-selected-pages"
+  }
+}

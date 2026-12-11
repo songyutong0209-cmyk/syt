@@ -1,0 +1,79 @@
+{
+  "cover": {
+    "src": "projects/repose/cover.webp",
+    "width": 1920,
+    "height": 723,
+    "source": "product",
+    "sourcePage": 5,
+    "crop": [
+      0.35,
+      0.305,
+      0.955,
+      0.71
+    ],
+    "alt": "情绪形态总览与编辑界面"
+  },
+  "outcomes": [
+    {
+      "src": "projects/repose/outcome-01.webp",
+      "width": 1509,
+      "height": 838,
+      "source": "product",
+      "sourcePage": 5,
+      "crop": [
+        0.357,
+        0.312,
+        0.75,
+        0.7
+      ],
+      "alt": "情绪形态陈列界面"
+    },
+    {
+      "src": "projects/repose/outcome-02.webp",
+      "width": 738,
+      "height": 847,
+      "source": "product",
+      "sourcePage": 5,
+      "crop": [
+        0.76,
+        0.312,
+        0.952,
+        0.704
+      ],
+      "alt": "情绪记录与形态编辑界面"
+    }
+  ],
+  "motif": {
+    "status": "reference-only",
+    "finalAsset": null,
+    "reference": {
+      "src": "projects/repose/motif-reference.webp",
+      "width": 77,
+      "height": 119,
+      "source": "product",
+      "sourcePage": 5,
+      "crop": [
+        0.411,
+        0.378,
+        0.431,
+        0.433
+      ],
+      "alt": "情绪形态截图参考，非独立 SVG"
+    }
+  },
+  "pages": [
+    {
+      "src": "projects/repose/pages/01-product-p05.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "product",
+      "sourcePage": 5,
+      "supplemental": false
+    }
+  ],
+  "pdf": {
+    "src": "projects/repose/repose.pdf",
+    "pageCount": 1,
+    "type": "rasterized-selected-pages"
+  }
+}

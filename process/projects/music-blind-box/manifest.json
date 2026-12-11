@@ -1,0 +1,93 @@
+{
+  "cover": {
+    "src": "projects/music-blind-box/cover.webp",
+    "width": 1920,
+    "height": 1090,
+    "source": "product",
+    "sourcePage": 7,
+    "crop": [
+      0,
+      0.008,
+      1,
+      0.214
+    ],
+    "alt": "音乐盲盒原项目封面"
+  },
+  "outcomes": [
+    {
+      "src": "projects/music-blind-box/outcome-01.webp",
+      "width": 2560,
+      "height": 740,
+      "source": "product",
+      "sourcePage": 7,
+      "crop": [
+        0,
+        0.69,
+        1,
+        0.795
+      ],
+      "alt": "复古播放器与盲盒抽取"
+    },
+    {
+      "src": "projects/music-blind-box/outcome-02.webp",
+      "width": 2560,
+      "height": 684,
+      "source": "product",
+      "sourcePage": 7,
+      "crop": [
+        0,
+        0.797,
+        1,
+        0.894
+      ],
+      "alt": "盲盒制作与卡片式抽取"
+    },
+    {
+      "src": "projects/music-blind-box/outcome-03.webp",
+      "width": 2560,
+      "height": 741,
+      "source": "product",
+      "sourcePage": 7,
+      "crop": [
+        0,
+        0.895,
+        1,
+        1
+      ],
+      "alt": "盲盒收藏架与播放器细节"
+    }
+  ],
+  "motif": {
+    "status": "reference-only",
+    "finalAsset": null,
+    "reference": {
+      "src": "projects/music-blind-box/motif-reference.webp",
+      "width": 486,
+      "height": 465,
+      "source": "product",
+      "sourcePage": 7,
+      "crop": [
+        0.68,
+        0.448,
+        0.87,
+        0.514
+      ],
+      "alt": "蓝色音乐盲盒截图参考，非独立模型"
+    }
+  },
+  "pages": [
+    {
+      "src": "projects/music-blind-box/pages/01-product-p07.webp",
+      "width": 2560,
+      "height": 7053,
+      "source": "product",
+      "sourcePage": 7,
+      "supplemental": false
+    }
+  ],
+  "pdf": {
+    "src": "projects/music-blind-box/music-blind-box.pdf",
+    "pageCount": 1,
+    "type": "rasterized-selected-pages"
+  }
+}

@@ -1,0 +1,44 @@
+/* Phase 03 视觉方向：暖白背景、灰褐文字、克制的编辑设计感。 */
+:root {
+  color-scheme: light;
+  --color-background: #F6F4EE;
+  --color-surface: #EDEAE1;
+  --color-text: #625D55;
+  --color-muted: #8A847A;
+  --color-outline: #9C958B;
+  --color-divider: #D8D3CA;
+  --color-border: #D8D3CA;
+  --color-link: #625D55;
+  --color-focus: #625D55;
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-size-small: 0.875rem;
+  --font-size-body: 1rem;
+  --font-size-title: clamp(2rem, 5vw, 3.5rem);
+  --font-size-heading: 1.5rem;
+  --font-size-subheading: 1.125rem;
+  --line-height-body: 1.65;
+  --line-height-heading: 1.2;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --page-gutter: clamp(1rem, 4vw, 3rem);
+  --content-max: 72rem;
+  --stage-min-height: 15rem;
+  --radius-small: 0.25rem;
+  --border-width: 1px;
+  --focus-width: 3px;
+  --motion-duration-fast: 160ms;
+  --motion-duration-normal: 280ms;
+  --motion-ease: ease-out;
+
+  /* 物件 Blur-to-Focus 交互参数 */
+  --motif-blur: 12px;
+  --motif-hover-scale: 1.05;
+  --motif-transition-duration: 450ms;
+  --motif-transition-easing: cubic-bezier(0.22, 1, 0.36, 1);
+}

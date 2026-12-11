@@ -1,0 +1,141 @@
+{
+  "cover": {
+    "src": "projects/fitparty/cover.webp",
+    "width": 1920,
+    "height": 1124,
+    "source": "product",
+    "sourcePage": 2,
+    "crop": [
+      0,
+      0,
+      1,
+      0.165
+    ],
+    "alt": "FitParty 中文原项目封面"
+  },
+  "outcomes": [
+    {
+      "src": "projects/fitparty/outcome-01.webp",
+      "width": 2560,
+      "height": 1440,
+      "source": "ual",
+      "sourcePage": 21,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alt": "美食抽奖机与饮食灵感"
+    },
+    {
+      "src": "projects/fitparty/outcome-02.webp",
+      "width": 2560,
+      "height": 1440,
+      "source": "ual",
+      "sourcePage": 22,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alt": "健康任务、进度和打卡界面"
+    },
+    {
+      "src": "projects/fitparty/outcome-03.webp",
+      "width": 1305,
+      "height": 845,
+      "source": "product",
+      "sourcePage": 4,
+      "crop": [
+        0.43,
+        0.29,
+        0.94,
+        0.401
+      ],
+      "alt": "抽奖机与转盘交互说明"
+    }
+  ],
+  "motif": {
+    "status": "reference-only",
+    "finalAsset": null,
+    "reference": {
+      "src": "projects/fitparty/motif-reference.webp",
+      "width": 687,
+      "height": 1123,
+      "source": "ual",
+      "sourcePage": 21,
+      "crop": [
+        0.303,
+        0.254,
+        0.482,
+        0.774
+      ],
+      "alt": "美食抽奖机界面裁切，保留 UI 背景"
+    }
+  },
+  "pages": [
+    {
+      "src": "projects/fitparty/pages/01-product-p02.webp",
+      "width": 2560,
+      "height": 9076,
+      "source": "product",
+      "sourcePage": 2,
+      "supplemental": false
+    },
+    {
+      "src": "projects/fitparty/pages/02-product-p03.webp",
+      "width": 2560,
+      "height": 6558,
+      "source": "product",
+      "sourcePage": 3,
+      "supplemental": false
+    },
+    {
+      "src": "projects/fitparty/pages/03-product-p04.webp",
+      "width": 2560,
+      "height": 7605,
+      "source": "product",
+      "sourcePage": 4,
+      "supplemental": false
+    },
+    {
+      "src": "projects/fitparty/pages/04-ual-p19.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 19,
+      "supplemental": true
+    },
+    {
+      "src": "projects/fitparty/pages/05-ual-p20.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 20,
+      "supplemental": true
+    },
+    {
+      "src": "projects/fitparty/pages/06-ual-p21.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 21,
+      "supplemental": true
+    },
+    {
+      "src": "projects/fitparty/pages/07-ual-p22.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 22,
+      "supplemental": true
+    }
+  ],
+  "pdf": {
+    "src": "projects/fitparty/fitparty.pdf",
+    "pageCount": 7,
+    "type": "rasterized-selected-pages"
+  }
+}

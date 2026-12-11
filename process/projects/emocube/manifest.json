@@ -1,0 +1,149 @@
+{
+  "cover": {
+    "src": "projects/emocube/cover.webp",
+    "width": 1920,
+    "height": 1080,
+    "source": "ual",
+    "sourcePage": 11,
+    "crop": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "alt": "EmoCube 原项目封面"
+  },
+  "outcomes": [
+    {
+      "src": "projects/emocube/outcome-01.webp",
+      "width": 2560,
+      "height": 1440,
+      "source": "ual",
+      "sourcePage": 16,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alt": "九个情绪角色及其分类"
+    },
+    {
+      "src": "projects/emocube/outcome-02.webp",
+      "width": 2560,
+      "height": 1440,
+      "source": "ual",
+      "sourcePage": 17,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alt": "情绪日记与情绪轮界面"
+    },
+    {
+      "src": "projects/emocube/outcome-03.webp",
+      "width": 2560,
+      "height": 1440,
+      "source": "ual",
+      "sourcePage": 18,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alt": "情绪签卡与 AR 应用情境"
+    }
+  ],
+  "motif": {
+    "status": "reference-only",
+    "finalAsset": null,
+    "reference": {
+      "src": "projects/emocube/motif-reference.webp",
+      "width": 503,
+      "height": 506,
+      "source": "ual",
+      "sourcePage": 16,
+      "crop": [
+        0.234,
+        0.39,
+        0.365,
+        0.624
+      ],
+      "alt": "情绪角色卡裁切，保留底板"
+    }
+  },
+  "pages": [
+    {
+      "src": "projects/emocube/pages/01-ual-p11.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 11,
+      "supplemental": false
+    },
+    {
+      "src": "projects/emocube/pages/02-ual-p12.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 12,
+      "supplemental": false
+    },
+    {
+      "src": "projects/emocube/pages/03-ual-p13.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 13,
+      "supplemental": false
+    },
+    {
+      "src": "projects/emocube/pages/04-ual-p14.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 14,
+      "supplemental": false
+    },
+    {
+      "src": "projects/emocube/pages/05-ual-p15.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 15,
+      "supplemental": false
+    },
+    {
+      "src": "projects/emocube/pages/06-ual-p16.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 16,
+      "supplemental": false
+    },
+    {
+      "src": "projects/emocube/pages/07-ual-p17.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 17,
+      "supplemental": false
+    },
+    {
+      "src": "projects/emocube/pages/08-ual-p18.webp",
+      "width": 3840,
+      "height": 2160,
+      "source": "ual",
+      "sourcePage": 18,
+      "supplemental": false
+    }
+  ],
+  "pdf": {
+    "src": "projects/emocube/emocube.pdf",
+    "pageCount": 8,
+    "type": "rasterized-selected-pages"
+  }
+}

@@ -1,0 +1,8 @@
+/* Future CSS motion belongs here; JS/3D animations must also honor this preference. */
+@media (prefers-reduced-motion: no-preference) {
+  a { transition: color var(--motion-duration-fast) var(--motion-ease); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --motion-duration-fast: 0ms; --motion-duration-normal: 0ms; }
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+# Original portfolio PDFs remain local and are never copied to the website.
+/*.pdf
+# Private review files, source extracts and verification snapshots.
+work/
+# Local AI assistant working notes; keep out of the public repository.
+.workbuddy/

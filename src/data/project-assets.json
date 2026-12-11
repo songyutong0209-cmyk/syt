@@ -1,0 +1,629 @@
+{
+  "repose": {
+    "cover": {
+      "src": "projects/repose/cover.webp",
+      "width": 1920,
+      "height": 723,
+      "source": "product",
+      "sourcePage": 5,
+      "crop": [
+        0.35,
+        0.305,
+        0.955,
+        0.71
+      ],
+      "alt": "情绪形态总览与编辑界面"
+    },
+    "outcomes": [
+      {
+        "src": "projects/repose/outcome-01.webp",
+        "width": 1509,
+        "height": 838,
+        "source": "product",
+        "sourcePage": 5,
+        "crop": [
+          0.357,
+          0.312,
+          0.75,
+          0.7
+        ],
+        "alt": "情绪形态陈列界面"
+      },
+      {
+        "src": "projects/repose/outcome-02.webp",
+        "width": 738,
+        "height": 847,
+        "source": "product",
+        "sourcePage": 5,
+        "crop": [
+          0.76,
+          0.312,
+          0.952,
+          0.704
+        ],
+        "alt": "情绪记录与形态编辑界面"
+      }
+    ],
+    "motif": {
+      "status": "reference-only",
+      "finalAsset": null,
+      "reference": {
+        "src": "projects/repose/motif-reference.webp",
+        "width": 77,
+        "height": 119,
+        "source": "product",
+        "sourcePage": 5,
+        "crop": [
+          0.411,
+          0.378,
+          0.431,
+          0.433
+        ],
+        "alt": "情绪形态截图参考，非独立 SVG"
+      }
+    },
+    "pages": [
+      {
+        "src": "projects/repose/pages/01-product-p05.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "product",
+        "sourcePage": 5,
+        "supplemental": false
+      }
+    ],
+    "pdf": {
+      "src": "projects/repose/repose.pdf",
+      "pageCount": 1,
+      "type": "rasterized-selected-pages"
+    }
+  },
+  "moonlit-mall": {
+    "cover": {
+      "src": "projects/moonlit-mall/cover.webp",
+      "width": 1920,
+      "height": 1080,
+      "source": "ual",
+      "sourcePage": 1,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alt": "Moonlit Mall 原项目封面"
+    },
+    "outcomes": [
+      {
+        "src": "projects/moonlit-mall/outcome-01.webp",
+        "width": 2560,
+        "height": 1440,
+        "source": "ual",
+        "sourcePage": 8,
+        "crop": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "alt": "商城页面与睡眠币兑换流程"
+      },
+      {
+        "src": "projects/moonlit-mall/outcome-02.webp",
+        "width": 2560,
+        "height": 1440,
+        "source": "ual",
+        "sourcePage": 9,
+        "crop": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "alt": "消费小票与海报"
+      },
+      {
+        "src": "projects/moonlit-mall/outcome-03.webp",
+        "width": 2560,
+        "height": 1440,
+        "source": "ual",
+        "sourcePage": 10,
+        "crop": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "alt": "虚构商品渲染成果"
+      }
+    ],
+    "motif": {
+      "status": "reference-only",
+      "finalAsset": null,
+      "reference": {
+        "src": "projects/moonlit-mall/motif-reference.webp",
+        "width": 338,
+        "height": 370,
+        "source": "ual",
+        "sourcePage": 5,
+        "crop": [
+          0.852,
+          0.684,
+          0.94,
+          0.855
+        ],
+        "alt": "睡眠币原版画面裁切，保留背景"
+      }
+    },
+    "pages": [
+      {
+        "src": "projects/moonlit-mall/pages/01-ual-p01.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 1,
+        "supplemental": false
+      },
+      {
+        "src": "projects/moonlit-mall/pages/02-ual-p02.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 2,
+        "supplemental": false
+      },
+      {
+        "src": "projects/moonlit-mall/pages/03-ual-p03.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 3,
+        "supplemental": false
+      },
+      {
+        "src": "projects/moonlit-mall/pages/04-ual-p04.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 4,
+        "supplemental": false
+      },
+      {
+        "src": "projects/moonlit-mall/pages/05-ual-p05.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 5,
+        "supplemental": false
+      },
+      {
+        "src": "projects/moonlit-mall/pages/06-ual-p06.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 6,
+        "supplemental": false
+      },
+      {
+        "src": "projects/moonlit-mall/pages/07-ual-p07.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 7,
+        "supplemental": false
+      },
+      {
+        "src": "projects/moonlit-mall/pages/08-ual-p08.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 8,
+        "supplemental": false
+      },
+      {
+        "src": "projects/moonlit-mall/pages/09-ual-p09.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 9,
+        "supplemental": false
+      },
+      {
+        "src": "projects/moonlit-mall/pages/10-ual-p10.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 10,
+        "supplemental": false
+      }
+    ],
+    "pdf": {
+      "src": "projects/moonlit-mall/moonlit-mall.pdf",
+      "pageCount": 10,
+      "type": "rasterized-selected-pages"
+    }
+  },
+  "emocube": {
+    "cover": {
+      "src": "projects/emocube/cover.webp",
+      "width": 1920,
+      "height": 1080,
+      "source": "ual",
+      "sourcePage": 11,
+      "crop": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "alt": "EmoCube 原项目封面"
+    },
+    "outcomes": [
+      {
+        "src": "projects/emocube/outcome-01.webp",
+        "width": 2560,
+        "height": 1440,
+        "source": "ual",
+        "sourcePage": 16,
+        "crop": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "alt": "九个情绪角色及其分类"
+      },
+      {
+        "src": "projects/emocube/outcome-02.webp",
+        "width": 2560,
+        "height": 1440,
+        "source": "ual",
+        "sourcePage": 17,
+        "crop": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "alt": "情绪日记与情绪轮界面"
+      },
+      {
+        "src": "projects/emocube/outcome-03.webp",
+        "width": 2560,
+        "height": 1440,
+        "source": "ual",
+        "sourcePage": 18,
+        "crop": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "alt": "情绪签卡与 AR 应用情境"
+      }
+    ],
+    "motif": {
+      "status": "reference-only",
+      "finalAsset": null,
+      "reference": {
+        "src": "projects/emocube/motif-reference.webp",
+        "width": 503,
+        "height": 506,
+        "source": "ual",
+        "sourcePage": 16,
+        "crop": [
+          0.234,
+          0.39,
+          0.365,
+          0.624
+        ],
+        "alt": "情绪角色卡裁切，保留底板"
+      }
+    },
+    "pages": [
+      {
+        "src": "projects/emocube/pages/01-ual-p11.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 11,
+        "supplemental": false
+      },
+      {
+        "src": "projects/emocube/pages/02-ual-p12.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 12,
+        "supplemental": false
+      },
+      {
+        "src": "projects/emocube/pages/03-ual-p13.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 13,
+        "supplemental": false
+      },
+      {
+        "src": "projects/emocube/pages/04-ual-p14.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 14,
+        "supplemental": false
+      },
+      {
+        "src": "projects/emocube/pages/05-ual-p15.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 15,
+        "supplemental": false
+      },
+      {
+        "src": "projects/emocube/pages/06-ual-p16.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 16,
+        "supplemental": false
+      },
+      {
+        "src": "projects/emocube/pages/07-ual-p17.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 17,
+        "supplemental": false
+      },
+      {
+        "src": "projects/emocube/pages/08-ual-p18.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 18,
+        "supplemental": false
+      }
+    ],
+    "pdf": {
+      "src": "projects/emocube/emocube.pdf",
+      "pageCount": 8,
+      "type": "rasterized-selected-pages"
+    }
+  },
+  "fitparty": {
+    "cover": {
+      "src": "projects/fitparty/cover.webp",
+      "width": 1920,
+      "height": 1124,
+      "source": "product",
+      "sourcePage": 2,
+      "crop": [
+        0,
+        0,
+        1,
+        0.165
+      ],
+      "alt": "FitParty 中文原项目封面"
+    },
+    "outcomes": [
+      {
+        "src": "projects/fitparty/outcome-01.webp",
+        "width": 2560,
+        "height": 1440,
+        "source": "ual",
+        "sourcePage": 21,
+        "crop": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "alt": "美食抽奖机与饮食灵感"
+      },
+      {
+        "src": "projects/fitparty/outcome-02.webp",
+        "width": 2560,
+        "height": 1440,
+        "source": "ual",
+        "sourcePage": 22,
+        "crop": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "alt": "健康任务、进度和打卡界面"
+      },
+      {
+        "src": "projects/fitparty/outcome-03.webp",
+        "width": 1305,
+        "height": 845,
+        "source": "product",
+        "sourcePage": 4,
+        "crop": [
+          0.43,
+          0.29,
+          0.94,
+          0.401
+        ],
+        "alt": "抽奖机与转盘交互说明"
+      }
+    ],
+    "motif": {
+      "status": "reference-only",
+      "finalAsset": null,
+      "reference": {
+        "src": "projects/fitparty/motif-reference.webp",
+        "width": 687,
+        "height": 1123,
+        "source": "ual",
+        "sourcePage": 21,
+        "crop": [
+          0.303,
+          0.254,
+          0.482,
+          0.774
+        ],
+        "alt": "美食抽奖机界面裁切，保留 UI 背景"
+      }
+    },
+    "pages": [
+      {
+        "src": "projects/fitparty/pages/01-product-p02.webp",
+        "width": 2560,
+        "height": 9076,
+        "source": "product",
+        "sourcePage": 2,
+        "supplemental": false
+      },
+      {
+        "src": "projects/fitparty/pages/02-product-p03.webp",
+        "width": 2560,
+        "height": 6558,
+        "source": "product",
+        "sourcePage": 3,
+        "supplemental": false
+      },
+      {
+        "src": "projects/fitparty/pages/03-product-p04.webp",
+        "width": 2560,
+        "height": 7605,
+        "source": "product",
+        "sourcePage": 4,
+        "supplemental": false
+      },
+      {
+        "src": "projects/fitparty/pages/04-ual-p19.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 19,
+        "supplemental": true
+      },
+      {
+        "src": "projects/fitparty/pages/05-ual-p20.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 20,
+        "supplemental": true
+      },
+      {
+        "src": "projects/fitparty/pages/06-ual-p21.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 21,
+        "supplemental": true
+      },
+      {
+        "src": "projects/fitparty/pages/07-ual-p22.webp",
+        "width": 3840,
+        "height": 2160,
+        "source": "ual",
+        "sourcePage": 22,
+        "supplemental": true
+      }
+    ],
+    "pdf": {
+      "src": "projects/fitparty/fitparty.pdf",
+      "pageCount": 7,
+      "type": "rasterized-selected-pages"
+    }
+  },
+  "music-blind-box": {
+    "cover": {
+      "src": "projects/music-blind-box/cover.webp",
+      "width": 1920,
+      "height": 1090,
+      "source": "product",
+      "sourcePage": 7,
+      "crop": [
+        0,
+        0.008,
+        1,
+        0.214
+      ],
+      "alt": "音乐盲盒原项目封面"
+    },
+    "outcomes": [
+      {
+        "src": "projects/music-blind-box/outcome-01.webp",
+        "width": 2560,
+        "height": 740,
+        "source": "product",
+        "sourcePage": 7,
+        "crop": [
+          0,
+          0.69,
+          1,
+          0.795
+        ],
+        "alt": "复古播放器与盲盒抽取"
+      },
+      {
+        "src": "projects/music-blind-box/outcome-02.webp",
+        "width": 2560,
+        "height": 684,
+        "source": "product",
+        "sourcePage": 7,
+        "crop": [
+          0,
+          0.797,
+          1,
+          0.894
+        ],
+        "alt": "盲盒制作与卡片式抽取"
+      },
+      {
+        "src": "projects/music-blind-box/outcome-03.webp",
+        "width": 2560,
+        "height": 741,
+        "source": "product",
+        "sourcePage": 7,
+        "crop": [
+          0,
+          0.895,
+          1,
+          1
+        ],
+        "alt": "盲盒收藏架与播放器细节"
+      }
+    ],
+    "motif": {
+      "status": "reference-only",
+      "finalAsset": null,
+      "reference": {
+        "src": "projects/music-blind-box/motif-reference.webp",
+        "width": 486,
+        "height": 465,
+        "source": "product",
+        "sourcePage": 7,
+        "crop": [
+          0.68,
+          0.448,
+          0.87,
+          0.514
+        ],
+        "alt": "蓝色音乐盲盒截图参考，非独立模型"
+      }
+    },
+    "pages": [
+      {
+        "src": "projects/music-blind-box/pages/01-product-p07.webp",
+        "width": 2560,
+        "height": 7053,
+        "source": "product",
+        "sourcePage": 7,
+        "supplemental": false
+      }
+    ],
+    "pdf": {
+      "src": "projects/music-blind-box/music-blind-box.pdf",
+      "pageCount": 1,
+      "type": "rasterized-selected-pages"
+    }
+  }
+}

@@ -1,10 +1,10 @@
 # Personal Portfolio V1.0 当前执行状态
 
-更新日期：2026-12-12。阶段：Phase 01 修复 + Phase 02 素材准备 + **Phase 03 首页视觉设计与交互（已完成）** + **Phase 04 GitHub Pages 部署（本地部分已完成，推送待负责人确认公开范围）**。
+更新日期：2026-12-12。阶段：Phase 01 修复 + Phase 02 素材准备 + **Phase 03 首页视觉设计与交互（已完成）** + **Phase 04 GitHub Pages 部署（已完成并上线）**。
 
 此文件供设计决策中心查看；每条执行任务完成后更新。设计判断与新命令由设计决策中心负责，当前工作区负责开发执行、素材处理与验证。
 
-## Phase 04 — GitHub Pages 部署（2026-12-12 进行中）
+## Phase 04 — GitHub Pages 部署（2026-12-12 已完成上线）
 
 目标地址 `https://songyutong0209-cmyk.github.io/syt/`，远程仓库 `https://github.com/songyutong0209-cmyk/syt.git`（公开、初始为空）。**视觉设计、动态效果与信息架构均未改动。**
 
@@ -13,7 +13,9 @@
 - **base 与工作流**：`vite.config.js` 的 `base` 由 `'./'` 改为 `'/syt/'`；新增 `.github/workflows/deploy.yml`（push 到 main 或手动触发，npm ci → build → configure-pages → upload-pages-artifact → deploy-pages），新增 `public/.nojekyll` 避免 Jekyll 处理。`assetUrl` 仍统一拼 `import.meta.env.BASE_URL`，无需改动数据层。
 - **生产验证**：`npm run build` 通过，`dist/index.html` 资源路径为 `/syt/assets/...`；在 `http://127.0.0.1:4173/syt/` 用真实 Chrome 跑全量验收，11 页、导航/刷新/前后退/项目切换/分区聚焦/404/移动端无溢出/图片全部通过，控制台零错误；hover 实测 `blur(12px)`→`blur(0)`、`scale 1`→`1.05`，照片 `opacity 0.7` / 宽 80px。
 - **排障记录**：Vite dev server 可能把 CSS 转换结果缓存为空字符串，导致样式整体失效；`touch` 对应 CSS 文件即可触发重新转换，无需重启服务。`verify-browser.mjs` 的 sectionFocus 断言存在偶发竞态，单独复现与重跑均通过。
-- **Git**：首次本地提交 `3e8b575`（134 文件，76.8 MB）；`.gitignore` 追加 `.workbuddy/`，与原有 `node_modules/`、`dist/`、`work/`、`*.pdf`、`.env*` 一起排除非公开内容。当前分支待改为 `main`，`origin` 待配置，**push 须待负责人确认公开范围后执行**。
+- **Git**：首次本地提交 `3e8b575`（134 文件，76.8 MB），部署配置提交 `3ad8f61`；`.gitignore` 追加 `.workbuddy/`，与原有 `node_modules/`、`dist/`、`work/`、`*.pdf`、`.env*` 一起排除非公开内容。分支改为 `main`，`origin` 已配置；负责人确认公开范围后已 push。
+- **网页端操作**：负责人在 Settings → Pages 把 Build and deployment 的 Source 设为 `GitHub Actions`，并在 Actions 页手动运行工作流（首次 push 触发的运行因 Pages 未启用，在 Setup Pages 步骤失败；Build 步骤本身成功）。
+- **上线验收**：`https://songyutong0209-cmyk.github.io/syt/` 返回 200，`/syt/assets/...`、照片、motif 素材、项目 PDF、`.nojekyll` 均可访问；对**线上地址**运行 `verify-browser.mjs`（`PORTFOLIO_TEST_URL`）全量通过，11 页、导航/刷新/前后退/项目切换/分区聚焦/404/移动端无溢出/图片、控制台零错误；线上实测 hover `blur(12px)`→`blur(0)`、其他物件保持模糊；照片 `opacity 0.7`，微信号与姓名显示正确。截图在 `work/home-page-check/live-*.png`。
 
 ## Phase 03 — 首页 V1.0（2026-12-12 完成）
 
